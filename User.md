@@ -32,4 +32,4 @@ url/nashi/web/user/get/{id}/
 
 ### Exemple :
 url/nashi/web/user/post/1
-{"id":1,"email":"bob@hotmail.fr","googleToken":"JeSuisUnTokenGoogle"}
+{"id":1,"email":"test@gmailtest.com","googleToken":"JeSuisUnTokenGoogle"}
