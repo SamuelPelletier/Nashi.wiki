@@ -7,6 +7,8 @@ url/nashi/web/user/post/
 ### Paramétre d'entrée dans le body : 
 - email (string): Contient l'email de l'utilisateur
 - token (string): Token google
+- firstname (string) : prénom de l'utilisateur
+- lastname (string) : nom de famille de l'utilisateur
 
 ### Paramétre de sortie: 
 - En développement pour l'instant aucun
