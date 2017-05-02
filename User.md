@@ -11,12 +11,12 @@ url/nashi/web/user/post/
 - lastname (string) : nom de famille de l'utilisateur
 
 ### Paramétre de sortie: 
-- En développement pour l'instant aucun
+- id (integer) : id de l'utilisateur
 Code retour 200
 
 ### Exemple :
 url/nashi/web/user/post/
-{"email":"test@gmailtest.com","token":"jesuisuntokengoogle"}
+{"id":"3"}
 
 # Get User
 
